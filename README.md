@@ -3,6 +3,10 @@
 🔐 Aspiring Cybersecurity Analyst
 
 ## Skills
-- SIEM (Splunk)
-- Wireshark, Nmap, Nessus
-- Ethical Hacking
+- SIEM & Log Analysis: Splunk  
+- Network Analysis & Scanning: Wireshark, Nmap, Nessus  
+- Web Security & Ethical Hacking: Burp Suite, Metasploit  
+- Operating Systems: Kali Linux, Windows  
+- Programming & Web: Python, JavaScript, HTML, CSS  
+- Tools: VS Code, Figma, Git 
+
